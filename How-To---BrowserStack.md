@@ -2,7 +2,7 @@
 
 ## Prerequisite
 * Create BrowserStack account or use an existing one.
-* Login in that account and get the following information - username / automate_key. That information can be found in [Java Example](https://www.browserstack.com/automate/java)
+* Login in that account and get the following information - username / automate_key. That information can be found in [BrowserStack Java Example](https://www.browserstack.com/automate/java)
 
 ## BrowserStack Access URL
 You can use the code below which will return BrowserStack url (just replace username / automate_key with real values):
