@@ -1,4 +1,4 @@
-# How to run Tests against BrowserStack environment
+# How To - BrowserStack
 
 ## Prerequisite
 * Create BrowserStack account or use an existing one.
