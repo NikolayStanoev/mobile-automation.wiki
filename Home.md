@@ -14,7 +14,7 @@ More information can be found [here](https://github.com/NikolayStanoev/mobile-au
 ## Execution against Sauce Labs
 The project contains information about how to run tests against Sauce Labs environment. If you have an existing Sauce Labs account then it would take just 10 minutes to run the first test using your account on Sauce Labs.
 
-More information can be found here.
+More information can be found [here](https://github.com/NikolayStanoev/mobile-automation/wiki/How-To-%E2%80%90-Sauce-Labs).
 
 ## Execution against Local environment
 The project contains information about how to run tests against local environment. 
