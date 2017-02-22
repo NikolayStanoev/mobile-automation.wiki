@@ -21,13 +21,14 @@ You can use the code below which will return BrowserStack url (just replace user
 
 ### iOS example
 ```java
-    private DesiredCapabilities getBrowserStackIPhoneCapabilities(){
-        DesiredCapabilities capabilities = new DesiredCapabilities();
-        capabilities.setCapability("os", "ios");
-        capabilities.setCapability("browser", "iPhone");
-        capabilities.setCapability("device", "iPhone 6S Plus");
-        capabilities.setCapability("version", "9.1");
-        capabilities.setCapability("browserstack.debug", "true"); 
+    private DesiredCapabilities getSauceLabsiPhoneCapabilities(){
+        DesiredCapabilities capabilities = DesiredCapabilities.iphone();
+        capabilities.setCapability("appiumVersion", "1.6.3");
+        capabilities.setCapability("deviceName","iPhone 7 Simulator");
+        capabilities.setCapability("deviceOrientation", "portrait");
+        capabilities.setCapability("platformVersion","10.0");
+        capabilities.setCapability("platformName", "iOS");
+        capabilities.setCapability("browserName", "Safari");
         return capabilities;
     }
 ```
@@ -47,8 +48,11 @@ You can use the code below which will return BrowserStack url (just replace user
 ```
 
 ### Notes
-* capabilities.setCapability("browserstack.debug", "true"); - this is not really needed but when you run the tests for first time it is quite useful.
-* Latest state for the information above can be found in [BrowserStack Wiki](https://www.browserstack.com/automate/java)
-* BrowserStack documentation is really good and you can use it always as reference.
-* Before decide using BrowserStack as your primary option check the following things (Pricing / iOS & Android OS Supported Versions for automated testing / Mobile Browser Version). 
+* Sauce Labs documentation is really good and can give you a lot of insights about automated testing on mobile.
+* Before decide using Sauce Labs as your primary option check the following things (Pricing / iOS & Android OS Supported Versions for automated testing / Mobile Browser Version). 
 
+### Useful Links
+* https://wiki.saucelabs.com/display/DOCS/The+Sauce+Labs+Cookbook+Home 
+* https://wiki.saucelabs.com/display/DOCS/Platform+Configurator#/
+* https://wiki.saucelabs.com/display/DOCS/Supported+Android+Emulators
+* https://wiki.saucelabs.com/display/DOCS/Requirements+for+Android+and+iOS+Mobile+Application+Testing
