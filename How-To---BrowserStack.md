@@ -1,5 +1,3 @@
-# How To - BrowserStack
-
 ## Prerequisite
 * Create BrowserStack account or use an existing one.
 * Login in that account and get the following information - username / automate_key. That information can be found in [BrowserStack Java Example](https://www.browserstack.com/automate/java)
