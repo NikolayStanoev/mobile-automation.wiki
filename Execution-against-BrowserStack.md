@@ -47,8 +47,5 @@ You can use the code below which will return BrowserStack url (just replace user
 * capabilities.setCapability("browserstack.debug", "true"); - this is not really needed but when you run the tests for first time it is quite useful.
 * Latest state for the information above can be found in [BrowserStack Wiki](https://www.browserstack.com/automate/java)
 * BrowserStack documentation is really good and you can use it always as reference.
-* Before decide using BrowserStack as your primary option check the following things
-** Pricing - is it ok for you / your company
-** iOS / Android OS Version which are supported for automated testing
-** Mobile Browser Version
+* Before decide using BrowserStack as your primary option check the following things (Pricing / iOS & Android OS Supported Versions for automated testing / Mobile Browser Version). 
 
