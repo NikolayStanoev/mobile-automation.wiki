@@ -5,7 +5,38 @@ The example below will be done for windows machine but it is almost the same for
 * Download and install latest jdk for your OS - [Download Link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
 * Download & Install latest node distribution for your OS - [Download Link] (https://nodejs.org/en/download/)
 * Add npm and nodejs paths in your PATH environment variable.
-* TBD
+
+If you have existing emulator you can skip the next section and proceed to Install Appium.
+### Setup AVD Emulator
+
+
+### Setup Genymotion Emulator
+Genymotion Emulator is free for personal use but if you want to use it for any other purpose you need to buy a license. Genymotion Pricing Information can be found [here](https://www.genymotion.com/pricing-and-licensing/)
+
+The steps below provides information about setting up Genymotion Emulator:
+* Create an account in https://www.genymotion.com/
+* Download the application with / without virtual box (depends whether you have or not have virtual box on your machine)
+* Install the downloaded app.
+* Once you start Genymotion application you will have to sign in with your account
+* Select Settings / ADB and put the path to your AndroidSDK folder
+* Click on Add button and download emulator that you want
+* Once the emulator is downloaded it will be available for you to play with it.
+
+Note - Genymotion emulators comes without Google Api which means that you need to install it manually. In order to do that you can check [here](https://www.genymotion.com/help/desktop/faq/#google-play-services)
+
+Once you do the steps above in order to install Google API you should install Chrome browser. Here you have two options:
+* Install latest Chrome browser version via google play
+* Install specific Chrome browser version manually. This can happen with the steps below:
+<ul><li>Open http://www.apkmirror.com/apk/google-inc/chrome/</li>
+<li> Find the version you want and download the variant for x86 architecture</li>
+<li> Drag&Drop the apk on the emulator</li>
+<li> Wait to install and restart the android emulator </li>
+<li> Stop all auto updates on the emulator </li>
+<li> Restart the emulator </li>
+<li> Emulator is ready </li>
+</ul>
+
+If you need other applications with specific version you can check [here](http://www.apkmirror.com/developers/).
 
 ## Install Appium
 Installing appium is really easy. You can find few examples below which could be useful in different situations
@@ -122,6 +153,10 @@ If you want to run a test you can do this:
 ### Useful Links
 * http://appium.io/slate/en/master/?java#
 * https://github.com/appium/appium
+* https://www.genymotion.com/help/desktop/faq/
+* https://www.genymotion.com/help/desktop/faq/#google-play-services
+* http://www.apkmirror.com/apk/google-inc/chrome/
+* http://www.apkmirror.com/developers/
 
 
 
