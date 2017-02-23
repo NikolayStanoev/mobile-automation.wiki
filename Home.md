@@ -22,7 +22,7 @@ The project contains information about how to run tests against local environmen
 ### Setting up environment for running tests on iOS Simulators
 More information can be found [here](https://github.com/NikolayStanoev/mobile-automation/wiki/Setup-%E2%80%90-iOS).
 ### Setting up environment for running tests on Android Emulators (native / Genymotion)
-More information can be found here.
+More information can be found [here](https://github.com/NikolayStanoev/mobile-automation/wiki/Setup-%E2%80%90-Android).
 ### Adding iOS Simulators / Android Emulators as part of Selenium Grid
 More information can be found here.
 
