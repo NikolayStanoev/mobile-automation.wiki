@@ -4,11 +4,19 @@ This page contains information for setting up local Android environment for runn
 The example below will be done for windows machine but it is almost the same for other OS.
 * Download and install latest jdk for your OS - [Download Link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
 * Download & Install latest node distribution for your OS - [Download Link] (https://nodejs.org/en/download/)
-* Add npm and nodejs paths in your PATH environment variable.
+* Add _**npm**_ and **_nodejs_** paths in your ***PATH*** environment variable.
+* Set ***JAVA_HOME*** to be your JDK path. The ***bin*** in that directory should be added to your PATH variable.
+* Install the Android SDK. 
+* Set the ***ANDROID_HOME*** environment variable to be your Android SDK path and add the ***tools*** and ***platform-tools*** folders to your _**PATH**_ variable.
 
 If you have existing emulator you can skip the next section and proceed to Install Appium.
 ### Setup AVD Emulator
-
+* Go to your AndroidSDK folder
+* Start _**SDK Manager.exe**_
+* Download & Install needed APIs (for example android 6 is API 23 / android 7.0 is API 24 / android 7.1.1 is API 25). You can download 
+* Start AVD Manager.exe
+* Create an emulator based on default templates or you can create an emulator with custom settings. If you want a custom emulator then you can do it on the fly - just get the values. An example for creating Samsung Emulator can be found [here](http://developer.samsung.com/technical-doc/view.do?v=T000000095) 
+* If you use Google APIs Intel Atom for CPU emulation then the emulator will have Chrome browser installed by default.
 
 ### Setup Genymotion Emulator
 Genymotion Emulator is free for personal use but if you want to use it for any other purpose you need to buy a license. Genymotion Pricing Information can be found [here](https://www.genymotion.com/pricing-and-licensing/)
