@@ -82,7 +82,8 @@ If you want to run a test you can do this:
 ```java
     public void appiumGenymotionExample() throws Exception {
         DesiredCapabilities capabilities = getGenymotionCapabilities();
-        WebDriver webDriver = new IOSDriver(new URL("http://localhost:4723/wd/hub"), capabilities);
+        WebDriver webDriver = new IOSDriver(new URL("http://localhost:4723/wd/hub"),
+                                              capabilities);
         webDriver.get("http://detectmybrowser.com/");
     }
 ```
@@ -112,7 +113,8 @@ If you want to run a test you can do this:
 ```java
     public void appiumAVDExample() throws Exception {
         DesiredCapabilities capabilities = getAVDCapabilities();
-        WebDriver webDriver = new IOSDriver(new URL("http://localhost:4723/wd/hub"), capabilities);
+        WebDriver webDriver = new IOSDriver(new URL("http://localhost:4723/wd/hub"),
+                                              capabilities);
         webDriver.get("http://detectmybrowser.com/");
     }
 ```
