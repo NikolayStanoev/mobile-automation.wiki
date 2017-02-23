@@ -117,7 +117,7 @@ If you want to run it against native android browser just change the commented l
     }
 ```
 
-If you want to run a test you can do this:
+If you want to run a test you can do this (be sure that emulator is started and loaded properly before starting the test):
 ```java
     public void appiumGenymotionExample() throws Exception {
         DesiredCapabilities capabilities = getGenymotionCapabilities();
@@ -148,7 +148,7 @@ If you want to run a test you can do this:
     }
 ```
 
-If you want to run a test you can do this:
+If you want to run a test you can do this(be sure that emulator is started and loaded properly before starting the test):
 ```java
     public void appiumAVDExample() throws Exception {
         DesiredCapabilities capabilities = getAVDCapabilities();
