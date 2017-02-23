@@ -1,4 +1,4 @@
-This page contains information for setting up local Android environment for running automated tests against Android Emulators. You will find information for setting up latest appium with Base Android Emulator / Genymotion Emulator.
+This page contains information for setting up local Android environment for running automated tests against _**Android Emulators**_. You will find information for setting up latest appium with AVD Emulator / Genymotion Emulator.
 
 ## Prerequisite
 The example below will be done for windows machine but it is almost the same for other OS.
@@ -14,19 +14,19 @@ If you have existing emulator you can skip the next section and proceed to Insta
 * Go to your AndroidSDK folder
 * Start _**SDK Manager.exe**_
 * Download & Install needed APIs (for example android 6 is API 23 / android 7.0 is API 24 / android 7.1.1 is API 25). You can download 
-* Start AVD Manager.exe
+* Start _**AVD Manager.exe**_
 * Create an emulator based on default templates or you can create an emulator with custom settings. If you want a custom emulator then you can do it on the fly - just get the values. An example for creating Samsung Emulator can be found [here](http://developer.samsung.com/technical-doc/view.do?v=T000000095) 
-* If you use Google APIs Intel Atom for CPU emulation then the emulator will have Chrome browser installed by default.
+* If you use _**Google APIs Intel Atom**_ for CPU emulation then the emulator will have Chrome browser installed by default.
 
 ### Setup Genymotion Emulator
-Genymotion Emulator is free for personal use but if you want to use it for any other purpose you need to buy a license. Genymotion Pricing Information can be found [here](https://www.genymotion.com/pricing-and-licensing/)
+_**Genymotion Emulator**_ is free for personal use but if you want to use it for any other purpose you need to buy a license. Genymotion Pricing Information can be found [here](https://www.genymotion.com/pricing-and-licensing/)
 
-The steps below provides information about setting up Genymotion Emulator:
+The steps below provides information about setting up _**Genymotion Emulator**_:
 * Create an account in https://www.genymotion.com/
 * Download the application with / without virtual box (depends whether you have or not have virtual box on your machine)
 * Install the downloaded app.
 * Once you start Genymotion application you will have to sign in with your account
-* Select Settings / ADB and put the path to your AndroidSDK folder
+* Select Settings -> ADB and put the path to your AndroidSDK folder
 * Click on Add button and download emulator that you want
 * Once the emulator is downloaded it will be available for you to play with it.
 
