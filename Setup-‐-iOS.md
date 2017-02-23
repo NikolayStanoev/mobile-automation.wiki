@@ -1,7 +1,7 @@
 This page contains information for setting up local iOS environment for running automated tests against iOS Simulators. You will find information for setting up latest appium / iOS Simulators.
 ## Prerequisite
 * You need to have a MAC machine and existing app store account. For app store account - you can create it on the fly it is free and you don`t need to link it with any credit cards.
-* Download and install latest jdk for MAC [Download](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* Download and install latest jdk for MAC - [Download Link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * Download latest Xcode Developer Tools - just open App Store application and search for xcode. You can get the latest one (for now it is 8.2.1)
 * Install Xcode once it is downloaded (follow the basic approach Next / Next / Finish :) )
 * Once Xcode is installed you will have latest iOS Simulators on the machine (in our case 10.2). If you want to have iOS Simulators with other versions then you can do the following -> Open Xcode and from the menu -> Xcode -> Preferences -> Components -> click on the version you want ( you will see a list with all simulator versions 10.1 / 10.0 / 9.3 / 9.2 / 9.1 / etc)
