@@ -2,8 +2,8 @@ This page contains information for setting up local Android environment for runn
 
 ## Prerequisite
 The example below will be done for windows machine but it is almost the same for other OS.
-* Download and install latest jdk for your OS - [Download Link](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
-* Download & Install latest node distribution for your OS - [Download Link] (https://nodejs.org/en/download/)
+* Download and install latest jdk for your OS - [_Download Link_](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
+* Download & Install latest node distribution for your OS - [_Download Link_] (https://nodejs.org/en/download/)
 * Add _**npm**_ and **_nodejs_** paths in your ***PATH*** environment variable.
 * Set ***JAVA_HOME*** to be your JDK path. The ***bin*** in that directory should be added to your PATH variable.
 * Install the Android SDK. 
@@ -15,22 +15,22 @@ If you have existing emulator you can skip the next section and proceed to Insta
 * Start _**SDK Manager.exe**_
 * Download & Install needed APIs (for example android 6 is API 23 / android 7.0 is API 24 / android 7.1.1 is API 25). You can download 
 * Start _**AVD Manager.exe**_
-* Create an emulator based on default templates or you can create an emulator with custom settings. If you want a custom emulator then you can do it on the fly - just get the values. An example for creating Samsung Emulator can be found [here](http://developer.samsung.com/technical-doc/view.do?v=T000000095) 
+* Create an emulator based on default templates or you can create an emulator with custom settings. If you want a custom emulator then you can do it on the fly - just get the values. An example for creating Samsung Emulator can be found [_**here**_](http://developer.samsung.com/technical-doc/view.do?v=T000000095) 
 * If you use _**Google APIs Intel Atom**_ for CPU emulation then the emulator will have Chrome browser installed by default.
 
 ### Setup Genymotion Emulator
-_**Genymotion Emulator**_ is free for personal use but if you want to use it for any other purpose you need to buy a license. Genymotion Pricing Information can be found [here](https://www.genymotion.com/pricing-and-licensing/)
+_**Genymotion Emulator**_ is free for personal use but if you want to use it for any other purpose you need to buy a license. Genymotion Pricing Information can be found [_**here**_](https://www.genymotion.com/pricing-and-licensing/)
 
 The steps below provides information about setting up _**Genymotion Emulator**_:
-* Create an account in https://www.genymotion.com/
+* Create an account [_**here**_](https://www.genymotion.com/)
 * Download the application with / without virtual box (depends whether you have or not have virtual box on your machine)
 * Install the downloaded app.
 * Once you start Genymotion application you will have to sign in with your account
-* Select Settings -> ADB and put the path to your AndroidSDK folder
-* Click on Add button and download emulator that you want
+* Select **_Settings_** -> **_ADB_** and put the path to your _**AndroidSDK**_ folder
+* Click on _**Add**_ button and download emulator that you want
 * Once the emulator is downloaded it will be available for you to play with it.
 
-Note - Genymotion emulators comes without Google Api which means that you need to install it manually. In order to do that you can check [here](https://www.genymotion.com/help/desktop/faq/#google-play-services)
+Note - Genymotion emulators comes without Google Api which means that you need to install it manually. In order to do that you can check [_**here**_](https://www.genymotion.com/help/desktop/faq/#google-play-services)
 
 Once you do the steps above in order to install Google API you should install Chrome browser. Here you have two options:
 * Install latest Chrome browser version via google play
@@ -44,7 +44,7 @@ Once you do the steps above in order to install Google API you should install Ch
 <li> Emulator is ready </li>
 </ul>
 
-If you need other applications with specific version you can check [here](http://www.apkmirror.com/developers/).
+If you need other applications with specific version you can check [_**here**_](http://www.apkmirror.com/developers/).
 
 ## Install Appium
 Installing appium is really easy. You can find few examples below which could be useful in different situations
@@ -72,21 +72,21 @@ Once appium is installed we have to install other dependencies which are needed 
 It is recommended to run appium-doctor once it is installed in order to see what is left in terms of environment setup
 
 ## Starting Appium
-In order to start appium you can run the command below. It will start appium and it will listen for request on http://0.0.0.0:4723/wd/hub url. Basically it will start appium with all default options / configs. 
+In order to start appium you can run the command below. It will start appium and it will listen for request on _**http://0.0.0.0:4723/wd/hub**_ url. Basically it will start appium with all default options / configs. 
 ```bat
    appium
 ```
 
 ## Prepare minimum capabilities for running the test
 As you can see from the examples above the minimim capabilities that you need to provide are:
-* PLATFORM_NAME - it should be Android
-* PLATFORM_VERSION - this is the Android Emulator OS version that you want to execute. 
-* DEVICE_NAME - this is the name of the device that you want to start. 
+* _PLATFORM_NAME_ - it should be Android
+* _PLATFORM_VERSION_ - this is the Android Emulator OS version that you want to execute. 
+* _DEVICE_NAME_ - this is the name of the device that you want to start. 
 <ul> <li> Genymotion Emulator - you should set the name of the emulator Samsung Galaxy S7 </li>
 <li> AVD emulator - you should set Android Emulator </li></ul>
-* BROWSER_NAME - it should be Chrome / Browser
-<ul> <li> Chrome - it is used to start chrome browser on the emulator. If Chrome is not installed on the emulator it will fail </li>
-<li> Browser - it is used to start native android browser. If it is not installed (for example 7.* versions) it will fail </li></ul>
+* _BROWSER_NAME_ - it should be Chrome / Browser
+<ul> <li> _Chrome_ - it is used to start chrome browser on the emulator. If Chrome is not installed on the emulator it will fail </li>
+<li> _Browser_ - it is used to start native android browser. If it is not installed (for example 7.* versions) it will fail </li></ul>
 
 
 Below you can see two examples with Genymotion emulator and AVD emulator.
