@@ -116,7 +116,7 @@ If you want to run a test you can do this:
 ```
 
 ### Useful Links
-* http://appium.io/slate/en/v1.6.0/?java#
+* http://appium.io/slate/en/master/?java#
 * https://github.com/appium/appium
 * https://github.com/appium/appium/blob/master/docs/en/appium-setup/running-on-osx.md
 * https://github.com/appium/appium/blob/master/docs/en/advanced-concepts/migrating-to-xcuitest.md
