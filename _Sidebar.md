@@ -4,5 +4,5 @@
 * [How To - Sauce Labs] (https://github.com/NikolayStanoev/mobile-automation/wiki/How-To-%E2%80%90-Sauce-Labs)
 
 **How To - Local**
-* [Setup - iOS]
+* [Setup - iOS](https://github.com/NikolayStanoev/mobile-automation/wiki/Setup-%E2%80%90-iOS)
 * [Setup - Android]
