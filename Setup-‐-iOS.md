@@ -74,6 +74,7 @@ As you can see from the examples above the minimim capabilities that you need to
 > Appium has built in support for XCUITest beginning with Appium 1.6. For the most part, the capabilities of XCUITest match those of UIAutomation, and so the Appium team was able to ensure that test behavior will stay the same. This is one of the great things about using Appium! Even with Apple completely changing the technology your tests are using, your scripts can stay mostly the same! That being said, there are some differences you'll need to be aware of which might require modification of your test scripts if you want to run them under our XCUITest automation backend. This document will help you with those differences.
 
 * BROWSER_NAME - it should be safari
+* launchTimeout - in seconds for how much time the Simulator should be ready.
 
 Below you can see two examples with iPhone / iPad Simulators.
 
