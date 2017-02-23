@@ -6,3 +6,4 @@
 **How To - Local**
 * [Setup - iOS](https://github.com/NikolayStanoev/mobile-automation/wiki/Setup-%E2%80%90-iOS)
 * [Setup - Android]
+* [Appium - Selenium Grid]
