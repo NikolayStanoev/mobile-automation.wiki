@@ -97,6 +97,14 @@ If you want to run it against native android browser just change the commented l
         capabilities.setCapability(MobileCapabilityType.BROWSER_NAME, "Browser");
 ```
 
+and comment chrome options
+```java
+//        ChromeOptions options = new ChromeOptions();
+//        options.addArguments("ignore-certificate-errors");
+//        options.addArguments("disable-translate");
+//        capabilities.setCapability(ChromeOptions.CAPABILITY, options);
+```
+
 ### Genymotion emulator
 ```java
     private DesiredCapabilities getGenymotionCapabilities(){
