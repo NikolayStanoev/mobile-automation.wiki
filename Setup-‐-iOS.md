@@ -54,6 +54,8 @@ Once appium is installed we have to install other dependencies which are needed 
 
 If you follow the steps above once appium-doctor is executed it will say that command line tools for Xcode are not installed. If you click Yes as an option appium-doctor will start downloading them and you can follow the wizard to install them. It is recommended once you install them to run appium-doctor one more time. Then you will see that all actions / dependencies are done and you are ready to proceed with running the tests on your machine.
 
+
+
 ## Starting Appium
 In order to start appium you can run the command below. It will start appium and it will listen for request on http://0.0.0.0:4723/wd/hub url. Basically it will start appium with all default options / configs. 
 ```bat
