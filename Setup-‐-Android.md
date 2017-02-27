@@ -16,7 +16,7 @@ If you have existing emulator you can skip the next section and proceed to Insta
 * Download & Install needed APIs (for example android 6 is API 23 / android 7.0 is API 24 / android 7.1.1 is API 25). You can download 
 * Start AVD Manager.exe
 * Create an emulator based on default templates or you can create an emulator with custom settings. If you want a custom emulator then you can do it on the fly - just get the values. An example for creating Samsung Emulator can be found [here](http://developer.samsung.com/technical-doc/view.do?v=T000000095) 
-* If you use Google APIs Intel Atom for CPU emulation then the emulator will have Chrome browser installed by default.
+* If you use Google APIs Intel Atom for CPU emulation then the emulator will have Chrome browser installed by default. However, there is a chance when you start Chrome to see Welcome To Chrome screen which might break the tests. In this case you can create an emulator via ARM and to manually install Chrome browser via Drag&Drop. Then you will be able to run the tests against latest chrome version.
 
 ### Setup Genymotion Emulator
 Genymotion Emulator is free for personal use but if you want to use it for any other purpose you need to buy a license. Genymotion Pricing Information can be found [here](https://www.genymotion.com/pricing-and-licensing/)
@@ -45,6 +45,12 @@ Once you do the steps above in order to install Google API you should install Ch
 </ul>
 
 If you need other applications with specific version you can check [here](http://www.apkmirror.com/developers/).
+
+Note: If you install Google Play + Chrome then you will have a problem with starting the browser if Chrome is higher than version 48. If you want to run against latest Chrome browser you can do the following:
+* Download Genymotion Emulator
+* Install Genymotion-ARM-Translation via Drag&Drop
+* Install Chrome browser manually via Drag&Drop
+Then you will be able to run the tests against the latest Chrome Browser Version
 
 ## Install Appium
 Installing appium is really easy. You can find few examples below which could be useful in different situations
