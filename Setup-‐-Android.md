@@ -76,7 +76,7 @@ Once appium is installed we have to install other dependencies which are needed 
 ```
 
 It is recommended to run appium-doctor once it is installed in order to see what is left in terms of environment setup!
-
+![Example](https://github.com/NikolayStanoev/mobile-automation/blob/master/resources/images/appium-doctor-android.PNG)
 
 ## Starting Appium
 In order to start appium you can run the command below. It will start appium and it will listen for request on http://0.0.0.0:4723/wd/hub url. Basically it will start appium with all default options / configs. 
