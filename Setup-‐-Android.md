@@ -48,7 +48,7 @@ If you need other applications with specific version you can check [here](http:/
 
 Note: If you install Google Play + Chrome then you will have a problem with starting the browser if Chrome is higher than version 48. If you want to run against latest Chrome browser you can do the following:
 * Download Genymotion Emulator
-* Install Genymotion-ARM-Translation via Drag&Drop
+* Install Genymotion-ARM-Translation [Download Link](https://goo.gl/1XNnmk) via Drag&Drop
 * Install Chrome browser manually via Drag&Drop
 Then you will be able to run the tests against the latest Chrome Browser Version
 
