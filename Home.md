@@ -24,7 +24,7 @@ More information can be found [here](https://github.com/NikolayStanoev/mobile-au
 ### Setting up environment for running tests on Android Emulators (AVD / Genymotion)
 More information can be found [here](https://github.com/NikolayStanoev/mobile-automation/wiki/Setup-%E2%80%90-Android).
 ### Adding iOS Simulators / Android Emulators as part of Selenium Grid
-More information can be found here.
+More information can be found [here](https://github.com/NikolayStanoev/mobile-automation/wiki/Mobile-Selenium-Grid).
 
 
 
