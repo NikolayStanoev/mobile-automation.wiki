@@ -65,7 +65,7 @@ In order to start appium you can run the command below. It will start appium and
 ```
 
 ## Prepare minimum capabilities for running the test
-As you can see from the examples above the minimim capabilities that you need to provide are:
+As you can see from the examples above the minimum capabilities that you need to provide are:
 * PLATFORM_NAME - it should be iOS
 * PLATFORM_VERSION - this is the iOS Simulator version that you want to execute. So if you have downloaded several iOS Simulator version then you can put any of the values here in order to start them. For example 10.2 / 10.1 / 9.2 / etc
 * DEVICE_NAME - this is the name of the device that you want to start - you can go to Xcode -> Open Developer Tool -> Simulator and it will run default iOS Simulator. After that you can click on the Simulator and from the menus to see all names - Hardware -> Device -> iOS 10.2 -> ... List with names
