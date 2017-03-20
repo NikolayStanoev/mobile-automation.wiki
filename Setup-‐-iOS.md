@@ -11,7 +11,7 @@ This page contains information for setting up local iOS environment for running 
 ```
 * Install node
 ```bat
-   brew isntall node
+   brew install node
 ```
 * Verify node and npm are installed correctly
 ```bat
